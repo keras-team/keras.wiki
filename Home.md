@@ -4,7 +4,7 @@ If you are already familiar with the [documentations](http://keras.io), here you
 
 ## Table of content:
 1. [How-Tos]()
-2. [Tutorials and lessons]()
+2. [Tutorials and lessons](https://github.com/fchollet/keras/wiki/Tutorials-and-lessons)
 3. [FAQ](http://keras.io/faq/#how-can-i-run-keras-on-gpu)
 
 ## Contributing:
