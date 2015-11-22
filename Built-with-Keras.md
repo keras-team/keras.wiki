@@ -14,4 +14,4 @@ Built with Keras is a curated list of models built with Keras.
 [Agnez](https://github.com/EderSantana/agnez): Analytics for Deep Learning projects.
 
 # Contributions:
-Suggest your model to this list in the [Issues](https://github.com/fchollet/keras/issues) tracker.
+Suggest your model to this list in the [here](https://github.com/fchollet/keras/issues/1058).
