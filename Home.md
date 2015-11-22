@@ -8,6 +8,6 @@ If you are already familiar with the [documentation](http://keras.io), here you 
 3. [FAQ](http://keras.io/faq/#how-can-i-run-keras-on-gpu)
 
 ## Contributing:
-Rules for contributing to this wiki:
-* Create an [Issue](https://github.com/fchollet/keras/issues/1058) starting with the `[wiki]` tag.
-* @fchollet or @EderSantana will do the addition or guide you to do it.
+To contribute to this wiki:
+* Comment your suggestions on this [Issue](https://github.com/fchollet/keras/issues/1058).
+* @fchollet or @EderSantana will do the addition or guide you on how to do it.
