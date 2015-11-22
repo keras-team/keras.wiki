@@ -8,4 +8,6 @@ If you are already familiar with the [documentations](http://keras.io), here you
 3. [Built with Keras]()
 
 ## Contributing:
-Rules for contributing to this wiki...
+Rules for contributing to this wiki:
+* Create and [Issue](https://github.com/fchollet/keras) starting with the `[wiki]` tag
+* @fchollet or @edersantana will do the addition or guide you to do it
