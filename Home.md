@@ -5,9 +5,9 @@ If you are already familiar with the [documentations](http://keras.io), here you
 ## Table of content:
 1. [Tutorials and lessons](https://github.com/fchollet/keras/wiki/Tutorials-and-lessons)
 2. [FAQ](http://keras.io/faq/#how-can-i-run-keras-on-gpu)
-3. [Built with Keras]()
+3. [Built with Keras](https://github.com/fchollet/keras/wiki/Built-with-Keras)
 
 ## Contributing:
 Rules for contributing to this wiki:
-* Create and [Issue](https://github.com/fchollet/keras) starting with the `[wiki]` tag.
+* Create and [Issue](https://github.com/fchollet/keras/issues/1058) starting with the `[wiki]` tag.
 * @fchollet or @EderSantana will do the addition or guide you to do it.
