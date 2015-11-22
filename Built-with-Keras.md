@@ -10,7 +10,7 @@ Built with Keras is a curated list of models built with Keras.
 [Visual-qa](https://github.com/avisingh599/visual-qa): Visual question answering.  
 
 # Visualization projects:
-[Hualos](https://github.com/fchollet/hualos): Keras Total Visualization project
+[Hualos](https://github.com/fchollet/hualos): Keras Total Visualization project.  
 [Agnez](https://github.com/EderSantana/agnez): Analytics for Deep Learning projects.
 
 # Contributions:
