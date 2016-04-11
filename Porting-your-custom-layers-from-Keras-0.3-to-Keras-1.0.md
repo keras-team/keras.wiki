@@ -4,7 +4,7 @@ A few things have changed, but overall you should be able to port your custom la
 
 - make sure your layer inherits from `keras.engine.topology.Layer` and not `MaskedLayer`. `MaskedLayer` has been removed.
 - the `build` method of the layer now receives an `input_shape` argument (instead of reading the input shape as `self.input_shape`. So convert `build(self)` to `build(self, input_shape)`. 
-- Convert the `output_shape` property to a mnethod `get_output_shape_for(self, input_shape)`. Make sure to remove the old `output_shape`.
+- Convert the `output_shape` property to a method `get_output_shape_for(self, input_shape)`. Make sure to remove the old `output_shape`.
 - The layer's logic now lives in a `call` method (note: NOT `__call__`. Your layer should NOT implement a `__call__` method). Convert the layer's `get_output(self, train=False)` method to `call(self, x, mask=None)`. Make sure to remove the old `get_output` method.
 
 ### If your layer uses a different behavior at training and test time:
