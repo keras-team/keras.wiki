@@ -14,6 +14,8 @@ Keras does not rely on the boolean flag `train` anymore. Instead, put phase-spec
 return K.in_train_phase(K.dropout(x, level=self.p), x)
 ```
 
+A layer that makes use of the learning phase should also set `self.uses_learning_phase = True`.
+
 ### For serialization:
 
 The config dictionary returned by your layer's `get_config` probably included the class name as `name`. Just remove that `name` entry from `get_config`.
