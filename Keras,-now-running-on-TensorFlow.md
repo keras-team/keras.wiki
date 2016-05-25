@@ -35,7 +35,7 @@ In summary: Theano has well-optimized tensor loops compared to TensorFlow, but r
 | mnist_cnn.py: compilation (s)    |  **0.8**              |       11.4   |
 | mnist_cnn.py: runtime/epoch (s)  | **190**               |       3230   |
 
-The following tests were run on a GeForce GTX 960 (CUDA 7.5, cuDNN v4). Compilation was performed on an Intel Core i7-5820K @ 3.30GHz. Note that compilation times are longer here because we're targeting the GPU instead of the CPU. (Compilation here is defined as the time to construct and compile the graph.)
+The following tests were run on a GeForce GTX 960 (CUDA 7.5, cuDNN v4). Compilation was performed on an Intel Core i7-5820K @ 3.30GHz. Note that compilation times are longer because we're targeting the GPU instead of the CPU. Compilation is defined here as the time to construct and compile the graph.
 
 |       Task                       | TensorFlow 0.8.0 (GPU) | Theano 0.8.2 (GPU) |
 |----------------------------------|------------------------|--------------------|        
