@@ -26,7 +26,7 @@ On CPU, here's what performance looks like right now on [some basic examples scr
 
 In summary: Theano has well-optimized tensor loops compared to TensorFlow, but relies on a poorly-performing CPU convolution operation (of course, few people would actually attempt to train convnets on CPU, although with TensorFlow it wouldn't be too unrealistic).
 
-|       Task                       |     TensorFlow        |      Theano  |
+|       Task                       |     TensorFlow (CPU)  | Theano (CPU) |
 |----------------------------------|-----------------------|--------------|        
 | mnist_mlp.py: compilation (s)    |  **0.6**              |      5.9     | 
 | mnist_mlp.py: runtime/epoch (s)  |    7.5                |     **6.3**  |
@@ -35,7 +35,17 @@ In summary: Theano has well-optimized tensor loops compared to TensorFlow, but r
 | mnist_cnn.py: compilation (s)    |  **0.8**              |       11.4   |
 | mnist_cnn.py: runtime/epoch (s)  | **190**               |       3230   |
 
-A similar benchmark on GPU will be added soon.
+The following tests were run on a GeForce GTX 960 (CUDA 7.5, cuDNN v4). Compilation was performed on an Intel Core i7-5820K @ 3.30GHz. Note that compilation times are longer here because we're targeting the GPU instead of the CPU. (Compilation here is defined as the time to construct and compile the graph.)
+
+|       Task                       | TensorFlow 0.8.0 (GPU) | Theano 0.8.2 (GPU) |
+|----------------------------------|------------------------|--------------------|        
+| mnist_mlp.py: compilation (s)    |                     62 |             **17** | 
+| mnist_mlp.py: runtime/epoch (s)  |                    3.1 |           **0.78** |
+| imdb_lstm.py: compilation (s)    |                **230** |                460 |
+| imdb_lstm.py: runtime/epoch (s)  |                     97 |             **27** | 
+| mnist_cnn.py: compilation (s)    |                 **58** |                 95 |
+| mnist_cnn.py: runtime/epoch (s)  |                     28 |            **6.0** |
+
 
 ## Known issues
 
