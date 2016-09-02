@@ -2,6 +2,7 @@ If you want to load pre-trained weights that include convolutions (layers `Convo
 
 ## From Theano to TensorFlow
 
+Keras backend should be TensorFlow in this case.
 First, load the Theano-trained weights into your TensorFlow model:
 
 ```python
@@ -30,6 +31,7 @@ K.get_session().run(ops)
 
 ## From TensorFlow to Theano
 
+Keras backend should be Theano in this case.
 First, load the TensorFlow-trained weights into your Theano model:
 
 ```python
