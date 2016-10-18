@@ -44,7 +44,7 @@ Keras backend should be Theano in this case.
 First, load the TensorFlow-trained weights into your Theano model:
 
 ```python
-model.load_weights('my_weights_theano.h5')
+model.load_weights('my_weights_tensorflow.h5')
 ```
 
 Then, just iterate over the weights and convert them on the fly:
