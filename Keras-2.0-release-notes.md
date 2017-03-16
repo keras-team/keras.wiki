@@ -167,7 +167,7 @@ Utilities should now be imported from `keras.utils` rather than from specific su
 
 ## Backend
 
-### `random_normal` and `truncated_normal`
+### random_normal and truncated_normal
 - `std` -> `stddev`
 
 ## Misc
