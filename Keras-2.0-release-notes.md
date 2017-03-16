@@ -165,6 +165,11 @@ The `Lambda` layer now supports a `mask` argument.
 Utilities should now be imported from `keras.utils` rather than from specific submodules (e.g. no more `keras.utils.np_utils...`).
 
 
+## Backend
+
+### `random_normal` and `truncated_normal`
+- `std` -> `stddev`
+
 ## Misc
 
 - In the backend, `set_image_ordering` and `image_ordering` are now `set_data_format` and `data_format`.
