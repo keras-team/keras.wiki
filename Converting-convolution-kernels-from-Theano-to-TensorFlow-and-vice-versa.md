@@ -14,7 +14,7 @@ Then, iterate over the weights and collect conversion ops:
 
 ```python
 from keras import backend as K
-from keras.utils.np_utils import convert_kernel
+from keras.utils.conv_utils import convert_kernel
 import tensorflow as tf
 ops = []
 for layer in model.layers:
@@ -51,7 +51,7 @@ Then, just iterate over the weights and convert them on the fly:
 
 ```python
 from keras import backend as K
-from keras.utils.np_utils import convert_kernel
+from keras.utils.conv_utils import convert_kernel
 
 for layer in model.layers:
    if layer.__class__.__name__ in ['Convolution1D', 'Convolution2D']:
