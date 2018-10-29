@@ -174,4 +174,3 @@ Utilities should now be imported from `keras.utils` rather than from specific su
 
 - In the backend, `set_image_ordering` and `image_ordering` are now `set_data_format` and `data_format`.
 - Any arguments (other than `nb_epoch`) prefixed with `nb_` has been renamed to be prefixed with `num_` instead. This affects two datasets and one preprocessing utility.
-- Editing as requested [here](https://github.com/keras-team/keras/issues/11517#issuecomment-433840296).
