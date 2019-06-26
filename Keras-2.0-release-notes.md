@@ -6,7 +6,7 @@ This document details changes, in particular API changes, occurring from Keras 1
 
 - The `nb_epoch` argument has been renamed `epochs` everywhere.
 - The methods `fit_generator`, `evaluate_generator` and `predict_generator` now work by drawing a number of *batches* from a generator (number of training steps), rather than a number of samples.
-    - `samples_per_epoch` was renamed `steps_per_epoch` in `fit_generator`.
+    - `samples_per_epoch` was changed to `steps_per_epoch` in `fit_generator`. It now refers to the number of batches an epoch is considered as done.
     - `nb_val_samples` was renamed `validation_steps` in `fit_generator`.
     - `val_samples` was renamed `steps` in `evaluate_generator` and `predict_generator`.
 - It is now possible to manually add a loss to a model by calling `model.add_loss(loss_tensor)`. The loss is added to the other losses of the model and minimized during training.
