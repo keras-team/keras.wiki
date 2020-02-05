@@ -77,6 +77,7 @@ Changed interface:
 Interface changes common to all convolutional layers:
 
 - `nb_filter` -> `filters`
+- 'nb_filter' is renamed as 'filters'.
 - float kernel dimension arguments become a single tuple argument, `kernel` size. E.g. a legacy call `Conv2D(10, 3, 3)` becomes `Conv2D(10, (3, 3))`
 - `kernel_size` can be set to an integer instead of a tuple, e.g. `Conv2D(10, 3)` is equivalent to `Conv2D(10, (3, 3))`.
 - `subsample` -> `strides`. Can also be set to an integer.
@@ -95,6 +96,7 @@ Interface changes common to all convolutional layers:
 
 
 ### Pooling1D
+the -> indicates that the terms has been renamed.
 
 - `pool_length` -> `pool_size`
 - `stride` -> `strides`
